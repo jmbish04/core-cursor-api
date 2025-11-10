@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CoreCursor - Intelligent Development</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-900 text-white">
+    <div id="nav-placeholder"></div>
+
+    <header class="cinematic-hero">
+        <div>
+            <h1 class="text-5xl font-bold">Intelligent Development, Supervised.</h1>
+            <p class="mt-4 text-xl">CoreCursor provides real-time insights and automated interventions for your development workflow.</p>
+            <div class="mt-8">
+                <a href="/health.html" class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded">Explore System</a>
+                <a href="/openapi.json" class="bg-gray-700 hover:bg-gray-600 text-white font-bold py-2 px-4 rounded ml-4">View API Spec</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto p-8">
+        <section id="features" class="my-12">
+            <h2 class="text-3xl font-bold text-center">Features</h2>
+            <!-- Feature cards would be dynamically generated or hardcoded here -->
+        </section>
+        <section id="use-cases" class="my-12">
+            <h2 class="text-3xl font-bold text-center">Use Cases</h2>
+        </section>
+    </main>
+
+    <script src="client.js"></script>
+    <script>
+        fetch('nav.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('nav-placeholder').innerHTML = data;
+            });
+    </script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+@import url('https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.css');
+
+/* Custom Styles */
+body {
+    background-color: #1a202c;
+    color: #cbd5e0;
+}
+
+.cinematic-hero {
+    background: linear-gradient(to right, #667eea, #764ba2);
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}

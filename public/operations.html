@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operations Dashboard - CoreCursor</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-900 text-white">
+    <div id="nav-placeholder"></div>
+
+    <main class="container mx-auto p-8">
+        <h1 class="text-4xl font-bold mb-4">Operations Dashboard</h1>
+        <div class="bg-gray-800 p-4 rounded">
+            <table id="sessions-table" class="w-full">
+                <!-- Session data will be loaded here by client.js -->
+            </table>
+        </div>
+    </main>
+
+    <script src="client.js"></script>
+    <script>
+        fetch('nav.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('nav-placeholder').innerHTML = data;
+            });
+    </script>
+</body>
+</html>
