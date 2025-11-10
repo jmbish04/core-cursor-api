@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Setup - CoreCursor</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-900 text-white">
+    <div id="nav-placeholder"></div>
+
+    <main class="container mx-auto p-8">
+        <h1 class="text-4xl font-bold mb-4">Setup Instructions</h1>
+        <p>Follow these steps to integrate CoreCursor with your local environment.</p>
+
+        <h2 class="text-2xl font-bold mt-8 mb-2">1. Install the Python Connector</h2>
+        <p>Download the Python connector script and place it in your project directory.</p>
+        <a href="/cursor_link.py" download class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded mt-2 inline-block">Download cursor_link.py</a>
+
+        <h2 class="text-2xl font-bold mt-8 mb-2">2. Configure Your API Key</h2>
+        <p>Set the `WORKER_API_KEY` environment variable to your API key.</p>
+        <pre class="bg-gray-800 p-4 rounded mt-2"><code>export WORKER_API_KEY="your-api-key"</code></pre>
+
+        <h2 class="text-2xl font-bold mt-8 mb-2">3. Run the Connector</h2>
+        <p>Run the connector script from your terminal.</p>
+        <pre class="bg-gray-800 p-4 rounded mt-2"><code>python cursor_link.py</code></pre>
+    </main>
+
+    <script src="client.js"></script>
+    <script>
+        fetch('nav.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('nav-placeholder').innerHTML = data;
+            });
+    </script>
+</body>
+</html>

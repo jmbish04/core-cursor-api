@@ -1,0 +1,52 @@
+{
+  "name": "core-cursor-api",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-03-07",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1
+  },
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS"
+  },
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "ROOM_DO",
+        "class_name": "RoomDO"
+      },
+      {
+        "name": "CURSOR_ROOM_DO",
+        "class_name": "CursorRoomDO"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_classes": [
+        "RoomDO",
+        "CursorRoomDO"
+      ]
+    }
+  ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "cursor-core-db",
+      "database_id": "7ec0bc3f-fdbf-4f20-a46e-5cb19f01abe0"
+    }
+  ],
+  "triggers": {
+    "crons": [
+      "*/15 * * * *"
+    ]
+  },
+  "ai": {
+    "binding": "AI"
+  }
+}

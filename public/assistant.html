@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assistant - CoreCursor</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-900 text-white">
+    <div id="nav-placeholder"></div>
+
+    <main class="container mx-auto p-8">
+        <h1 class="text-4xl font-bold mb-4">AI Assistant</h1>
+        <div id="chat-window" class="bg-gray-800 p-4 rounded" style="height: 500px; overflow-y: scroll;">
+            <!-- Chat messages will be displayed here -->
+        </div>
+        <div class="mt-4">
+            <input type="text" id="chat-input" class="w-full bg-gray-800 p-2 rounded" placeholder="Ask a question...">
+        </div>
+    </main>
+
+    <script src="client.js"></script>
+    <script>
+        fetch('nav.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('nav-placeholder').innerHTML = data;
+            });
+    </script>
+</body>
+</html>

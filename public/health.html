@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>System Health - CoreCursor</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-900 text-white">
+    <div id="nav-placeholder"></div>
+
+    <main class="container mx-auto p-8">
+        <h1 class="text-4xl font-bold mb-4">System Health</h1>
+        <button id="run-health-tests-btn" class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded">Run Health Tests</button>
+
+        <div id="health-results" class="mt-8">
+            <!-- Health test results will be displayed here -->
+        </div>
+    </main>
+
+    <script src="client.js"></script>
+    <script>
+        fetch('nav.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('nav-placeholder').innerHTML = data;
+            });
+    </script>
+</body>
+</html>
